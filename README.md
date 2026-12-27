@@ -57,7 +57,7 @@ The generated .dae files are not valid and do not work yet.
 | images        | 🟢 Fully implemented  |
 | materials     | 🟠 Partly implemented |
 | scene         | 🟢 Fully implemented  |
-| visual_scenes | 🟠 Partly implemented |
+| visual_scenes | 🟢 Fully implemented  |
 
 ## How can you help?
 
