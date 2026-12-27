@@ -1,13 +1,10 @@
 # 🤖 Super Robot Wars T map converter
 
-> [!CAUTION]
-> Work in progress: not working yet
-
 Convert maps from Super Robot Wars T to Collada.
 
 The maps use a binary form of Collada. In theory, it should be easy to convert them back to XML. In practice, however, the Collada format is so complex that it's hard to reconstruct the original XML.
 
-The binary files contains the XML nodes content and attributes, but the tags are missing. On top of the decompilation, this project aims at reconstructing the Collada XML markup, by guessing what the tags are meant to be.
+The binary files contains the XML nodes content and attributes, but the tags are missing. On top of the decompilation, this project reconstructs the Collada XML markup, by guessing what the tags are meant to be.
 
 This format may be used in other games too, but I haven't checked.
 
@@ -45,11 +42,11 @@ node index.js [options] path/to/map/folder
 
 ## Current status
 
-The generated .dae files are not valid and do not work yet.
+The generated .dae files are valid work.
 
 | Section       | Status                |
 | ------------- | --------------------- |
-| animations    | 🔴 Not implemented    |
+| animations    | 🟢 Fully implemented  |
 | asset         | 🟢 Fully implemented  |
 | controllers   | 🟢 Not needed         |
 | effects       | 🟢 Fully implemented  |

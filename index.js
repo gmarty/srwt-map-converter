@@ -5,22 +5,11 @@ import pkg from './package.json' with { type: 'json' }
 import parseDae from './lib/parse-dae.js'
 
 const options = {
-  version: {
-    type: 'boolean',
-    short: 'v',
-    default: false,
-  },
-  collada: {
-    type: 'string',
-    short: 'c',
-    default: '1.4.1',
-  },
+  version: { type: 'boolean', short: 'v', default: false },
+  collada: { type: 'string', short: 'c', default: '1.4.1' },
 }
 
-const { values, positionals } = parseArgs({
-  options,
-  allowPositionals: true,
-})
+const { values, positionals } = parseArgs({ options, allowPositionals: true })
 
 if (values.version) {
   const { version } = pkg
@@ -49,10 +38,8 @@ if (!positionals.length) {
   ${description} [version ${version}]
 
 \x1b[1mSynopsis:\x1b[0m
-  This tool attemps to parse a binary encoded map 3D model to Collada.
+  This tool parses a binary encoded map 3D model to Collada.
   Pass the path to one of the files containing the .dae.* extension.
-
-  \x1b[33m⚠️ Work in progress: not working yet\x1b[0m
 
 \x1b[1mUsage:\x1b[0m
   node ${basename(import.meta.url)} [options] path/to/map/folder
