@@ -52,7 +52,7 @@ The generated .dae files are not valid and do not work yet.
 | animations    | 🔴 Not implemented    |
 | asset         | 🟢 Fully implemented  |
 | controllers   | 🟢 Not needed         |
-| effects       | 🟠 Partly implemented |
+| effects       | 🟢 Fully implemented  |
 | geometries    | 🟢 Fully implemented  |
 | images        | 🟢 Fully implemented  |
 | materials     | 🟠 Partly implemented |
