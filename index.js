@@ -13,7 +13,7 @@ const options = {
   collada: {
     type: 'string',
     short: 'c',
-    default: '1.5.0',
+    default: '1.4.1',
   },
 }
 
@@ -58,7 +58,7 @@ if (!positionals.length) {
   node ${basename(import.meta.url)} [options] path/to/map/folder
 
 \x1b[1mOptions:\x1b[0m
-  --collada, -c   Specify the Collada version (default: 1.5.0).
+  --collada, -c   Specify the Collada version (default: 1.4.1).
   --version, -v   Print the version number.`)
   process.exit(0)
 }
@@ -77,7 +77,7 @@ const COLLADA_LIBRARIES = [
 const librariesRegexp = new RegExp(`\.dae\.(${COLLADA_LIBRARIES.join('|')})$`)
 const modelPath = positionals[0].replace(librariesRegexp, '')
 
-const dae = await parseDae(modelPath)
+const dae = await parseDae(modelPath, values['collada'])
 await writeFile(`./converted-dae/${basename(modelPath)}.dae`, dae, {
   encoding: 'utf-8',
 })

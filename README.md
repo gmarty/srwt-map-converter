@@ -40,7 +40,7 @@ node index.js [options] path/to/map/folder
 
 | Option            | Description                  | Default |
 | ----------------- | ---------------------------- | ------- |
-| `--collada`, `-c` | Specify the Collada version. | 1.5.0   |
+| `--collada`, `-c` | Specify the Collada version. | 1.4.1   |
 | `--version`, `-v` | Print the version number.    |         |
 
 ## Current status
