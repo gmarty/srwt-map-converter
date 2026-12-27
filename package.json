@@ -27,7 +27,7 @@
     "lib": "lib"
   },
   "devDependencies": {
-    "prettier": "^3.8.1"
+    "prettier": "^3.10.3"
   },
   "prettier": {
     "arrowParens": "always",
